@@ -25,11 +25,6 @@ HumanBodySegmentation/
 └── model.pt           <- trained model
 ```
 
-## Dataset
-
-This project uses the preprocessed human segmentation benchmark from [MeshCNN](https://github.com/ranahanocka/MeshCNN)
-([download](https://www.dropbox.com/scl/fi/r04ahap6vhuwzkjj9mpwk/human_seg.tar.gz?rlkey=dyjwx6ehxmarvtrzl6atvs9mz&e=1)).
-
 ## Methodology
 
 ![Pipeline](assets/pipeline.png)
