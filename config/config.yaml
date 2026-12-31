@@ -1,0 +1,21 @@
+data:
+  root: human_seg
+  labels_dir: seg
+  train_dir: train
+  test_dir: test
+  
+  sources:
+    - faust
+    - scape
+    - adobe
+
+render:
+  out_dir: outputs/render
+  elevations: [-30, 0, 30]
+  azimuths: [0, 90, 180, 270]
+  size: 256
+  dist: 1.9
+  fov: 45.0
+
+classes: [head, hand, forearm, upper arm, torso, thigh, shin, foot]
+colors: [[0.8, 0.3, 0.3], [0.3, 0.7, 0.3], [0.3, 0.45, 0.9], [0.95, 0.75, 0.2], [0.7, 0.35, 0.85], [0.2, 0.8, 0.8], [0.95, 0.55, 0.15], [0.6, 0.6, 0.6]]
